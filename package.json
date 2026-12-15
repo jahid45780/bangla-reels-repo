@@ -1,0 +1,33 @@
+{
+  "name": "bangla-comedy-reels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion project that turns Bangla voice-over audio, SRT and script.md into animated reels",
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "manifest": "tsx scripts/build-manifest.ts",
+    "lipsync": "tsx scripts/run-rhubarb.ts",
+    "check:assets": "tsx scripts/check-assets.ts",
+    "render": "tsx scripts/render-local.ts"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/noise": "4.0.550",
+    "@remotion/sfx": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "mediabunny": "1.66.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "5.9.3"
+  }
+}

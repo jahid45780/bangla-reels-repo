@@ -1,0 +1,391 @@
+{
+  "story-01": [
+    {
+      "id": "story-01-s2-sparkle",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "sparkle.wav",
+      "volume": 0.5,
+      "note": "sparkle"
+    },
+    {
+      "id": "story-01-s4-power-down",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "power-down.wav",
+      "volume": 0.7,
+      "note": "power-down"
+    },
+    {
+      "id": "story-01-s7-mosquito-buzz",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "mosquito-buzz.wav",
+      "volume": 0.45,
+      "note": "mosquito buzz"
+    },
+    {
+      "id": "story-01-s8-slap",
+      "line": 8,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "slap.wav",
+      "volume": 0.65,
+      "note": "slap-slap"
+    },
+    {
+      "id": "story-01-s10-comic-sting",
+      "line": 10,
+      "anchor": "end",
+      "offsetSec": -0.35,
+      "file": "comic-sting.wav",
+      "volume": 0.65,
+      "note": "comic sting"
+    }
+  ],
+  "story-02": [
+    {
+      "id": "story-02-s2-game-start",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "game-start.wav",
+      "volume": 0.5,
+      "note": "game start"
+    },
+    {
+      "id": "story-02-s3-whoosh",
+      "line": 3,
+      "anchor": "start",
+      "offsetSec": 0,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.35,
+      "note": "Fast zoom; energetic gestures."
+    },
+    {
+      "id": "story-02-s4-door-creak",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "door-creak.wav",
+      "volume": 0.55,
+      "note": "door creak"
+    },
+    {
+      "id": "story-02-s6-game-alert",
+      "line": 6,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "game-alert.wav",
+      "volume": 0.5,
+      "note": "game alert"
+    },
+    {
+      "id": "story-02-s7-dramatic-sting",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "dramatic-sting.wav",
+      "volume": 0.65,
+      "note": "dramatic sting"
+    },
+    {
+      "id": "story-02-s9-heartbeat",
+      "line": 9,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "heartbeat.wav",
+      "volume": 0.5,
+      "note": "suspense heartbeat"
+    }
+  ],
+  "story-03": [
+    {
+      "id": "story-03-s2-gasp",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "gasp.wav",
+      "volume": 0.55,
+      "note": "gasp"
+    },
+    {
+      "id": "story-03-s5-nervous-laugh",
+      "line": 5,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "nervous-laugh.wav",
+      "volume": 0.5,
+      "note": "nervous laugh"
+    },
+    {
+      "id": "story-03-s8-snore",
+      "line": 8,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "snore.wav",
+      "volume": 0.5,
+      "note": "snore"
+    },
+    {
+      "id": "story-03-s9-alarm",
+      "line": 9,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "alarm.wav",
+      "volume": 0.55,
+      "note": "alarm"
+    }
+  ],
+  "story-04": [
+    {
+      "id": "story-04-s2-angelic-sparkle",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "sparkle-angelic.wav",
+      "volume": 0.5,
+      "note": "angelic sparkle"
+    },
+    {
+      "id": "story-04-s4-western-standoff",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "western-standoff.wav",
+      "volume": 0.5,
+      "note": "western standoff"
+    },
+    {
+      "id": "story-04-s6-whoosh",
+      "line": 6,
+      "anchor": "start",
+      "offsetSec": 0,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.35,
+      "note": "Quick cut; innocent face."
+    },
+    {
+      "id": "story-04-s7-record-scratch",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.2,
+      "file": "https://remotion.media/record-scratch.wav",
+      "volume": 0.6,
+      "note": "record scratch"
+    },
+    {
+      "id": "story-04-s10-comic-fail",
+      "line": 10,
+      "anchor": "end",
+      "offsetSec": -0.35,
+      "file": "comic-fail.wav",
+      "volume": 0.65,
+      "note": "comic fail"
+    }
+  ],
+  "story-05": [
+    {
+      "id": "story-05-s4-car-horn",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "car-horn.wav",
+      "volume": 0.5,
+      "note": "horns"
+    },
+    {
+      "id": "story-05-s7-car-horn",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "car-horn.wav",
+      "volume": 0.5,
+      "note": "horn"
+    },
+    {
+      "id": "story-05-s10-comic-sting",
+      "line": 10,
+      "anchor": "end",
+      "offsetSec": -0.35,
+      "file": "comic-sting.wav",
+      "volume": 0.65,
+      "note": "laugh sting"
+    }
+  ],
+  "story-06": [
+    {
+      "id": "story-06-s2-mic-tap",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "mic-tap.wav",
+      "volume": 0.5,
+      "note": "mic announcement"
+    },
+    {
+      "id": "story-06-s4-crowd-rush",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "crowd-rush.wav",
+      "volume": 0.55,
+      "note": "crowd whoosh"
+    },
+    {
+      "id": "story-06-s7-wobble",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "wobble.wav",
+      "volume": 0.5,
+      "note": "wobble"
+    },
+    {
+      "id": "story-06-s10-comic-sting",
+      "line": 10,
+      "anchor": "end",
+      "offsetSec": -0.35,
+      "file": "comic-sting.wav",
+      "volume": 0.65,
+      "note": "comic sting"
+    }
+  ],
+  "story-07": [
+    {
+      "id": "story-07-s3-warning-beep",
+      "line": 3,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "warning-beep.wav",
+      "volume": 0.5,
+      "note": "warning beep"
+    },
+    {
+      "id": "story-07-s6-power-down",
+      "line": 6,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "power-down.wav",
+      "volume": 0.7,
+      "note": "power-off"
+    },
+    {
+      "id": "story-07-s9-birds",
+      "line": 9,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "birds.wav",
+      "volume": 0.4,
+      "note": "birds"
+    }
+  ],
+  "story-08": [
+    {
+      "id": "story-08-s8-record-scratch",
+      "line": 8,
+      "anchor": "start",
+      "offsetSec": 0.2,
+      "file": "https://remotion.media/record-scratch.wav",
+      "volume": 0.6,
+      "note": "record scratch"
+    },
+    {
+      "id": "story-08-s10-laughter-crowd",
+      "line": 10,
+      "anchor": "end",
+      "offsetSec": -0.6,
+      "file": "laughter-crowd.wav",
+      "volume": 0.5,
+      "note": "laughter"
+    }
+  ],
+  "story-09": [
+    {
+      "id": "story-09-s3-whoosh",
+      "line": 3,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.45,
+      "note": "whoosh"
+    },
+    {
+      "id": "story-09-s4-whoosh",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.45,
+      "note": "whoosh"
+    },
+    {
+      "id": "story-09-s7-impact",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "impact.wav",
+      "volume": 0.65,
+      "note": "impact"
+    },
+    {
+      "id": "story-09-s9-record-scratch",
+      "line": 9,
+      "anchor": "start",
+      "offsetSec": 0.2,
+      "file": "https://remotion.media/record-scratch.wav",
+      "volume": 0.6,
+      "note": "record scratch"
+    }
+  ],
+  "story-10": [
+    {
+      "id": "story-10-s2-alarm",
+      "line": 2,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "alarm.wav",
+      "volume": 0.55,
+      "note": "alarm"
+    },
+    {
+      "id": "story-10-s4-alarm",
+      "line": 4,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "alarm.wav",
+      "volume": 0.7150000000000001,
+      "note": "alarm louder"
+    },
+    {
+      "id": "story-10-s7-whoosh",
+      "line": 7,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.45,
+      "note": "whoosh"
+    },
+    {
+      "id": "story-10-s9-whoosh",
+      "line": 9,
+      "anchor": "start",
+      "offsetSec": 0,
+      "file": "https://remotion.media/whoosh.wav",
+      "volume": 0.35,
+      "note": "Sudden zoom; alarm sting."
+    },
+    {
+      "id": "story-10-s10-running-feet",
+      "line": 10,
+      "anchor": "start",
+      "offsetSec": 0.1,
+      "file": "running-feet.wav",
+      "volume": 0.5,
+      "note": "running feet"
+    }
+  ]
+}

@@ -1,0 +1,3425 @@
+{
+  "videos": [
+    {
+      "id": "story-01",
+      "folder": "story_01",
+      "number": 1,
+      "title": "কারেন্ট গেল, প্রেম গেল!",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "living-room",
+      "audioFile": "videos/story_01/voice.wav",
+      "srtFile": "videos/story_01/voice.srt",
+      "mouthFile": "videos/story_01/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 1,
+        "title": "কারেন্ট গেল, প্রেম গেল!",
+        "topic": "Load shedding ruins a romantic moment",
+        "visualStyle": "Bright, playful 2D cartoon; warm evening colors, deep blue night shadows, and a sudden blackout. Exaggerated facial expressions.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "rahat",
+            "nameBn": "রাহাত",
+            "nameEn": "Rahat",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 24,
+            "look": "Slim young man, side-parted black hair, hopeful romantic smile",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "side-part",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#8d949b",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "mita",
+            "nameBn": "মিতা",
+            "nameEn": "Mita",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "young-adult",
+            "ageYears": 22,
+            "look": "Expressive young woman, long black hair, quick witty smile",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "long",
+            "outfit": {
+              "kind": "salwar",
+              "top": "#1f8a8a",
+              "bottom": "#e9e4d4",
+              "shoes": "#7a4a28"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "mother",
+            "nameBn": "রাহাতের মা",
+            "nameEn": "Rahat's mother",
+            "role": "offscreen",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 50,
+            "look": "Warm but stern mother, hair bun with a grey streak",
+            "skin": "#a56a43",
+            "hair": "#6d6866",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#b4533c",
+              "bottom": "#b4533c",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[excited] আজকে রাহাতের জীবনে একদম রোমান্টিক রাত!",
+            "spokenText": "আজকে রাহাতের জীবনে একদম রোমান্টিক রাত!",
+            "tags": [
+              "excited"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[proud] চুল ঠিক, হাসি ঠিক—সব প্রস্তুত!",
+            "spokenText": "চুল ঠিক, হাসি ঠিক, সব প্রস্তুত!",
+            "tags": [
+              "proud"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[sweet] মিতা বলল, একটা সুন্দর কথা বলো তো!",
+            "spokenText": "মিতা বলল, একটা সুন্দর কথা বলো তো!",
+            "tags": [
+              "sweet"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "mita"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[dramatic] রাহাত কথা শুরু করতেই… ধপাস! কারেন্ট গায়েব!",
+            "spokenText": "রাহাত কথা শুরু করতেই… ধপাস! কারেন্ট গায়েব!",
+            "tags": [
+              "dramatic"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[scared] রাহাত কাঁপা গলায় বলল, তুমি আছো তো?",
+            "spokenText": "রাহাত কাঁপা গলায় বলল, তুমি আছো তো?",
+            "tags": [
+              "scared"
+            ],
+            "emotion": "scared",
+            "speakerIds": [
+              "rahat"
+            ],
+            "quoteStartWord": 4,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[romantic] মিতা বলল, হ্যাঁ, আমি তো আছি!",
+            "spokenText": "মিতা বলল, হ্যাঁ, আমি তো আছি!",
+            "tags": [
+              "romantic"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "mita"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[panicked] রাহাত চিৎকার করে, আমি তোমাকে না—মশাকে বলছি!",
+            "spokenText": "রাহাত চিৎকার করে, আমি তোমাকে না, মশাকে বলছি!",
+            "tags": [
+              "panicked"
+            ],
+            "emotion": "scared",
+            "speakerIds": [
+              "rahat"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[comedic] অন্ধকারে প্রেম কম, মশার আক্রমণ বেশি!",
+            "spokenText": "অন্ধকারে প্রেম কম, মশার আক্রমণ বেশি!",
+            "tags": [
+              "comedic"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[motherly] ঠিক তখনই মা ডাক দিলেন, মোমবাতি কোথায়?",
+            "spokenText": "ঠিক তখনই মা ডাক দিলেন, মোমবাতি কোথায়?",
+            "tags": [
+              "motherly"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[whispering] রাহাত বুঝল—আজ প্রেম নয়, আগে মশারি বাঁচাও!",
+            "spokenText": "রাহাত বুঝল, আজ প্রেম নয়, আগে মশারি বাঁচাও!",
+            "tags": [
+              "whispering"
+            ],
+            "emotion": "sneaky",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "রাহাত ঘরের লাইট জ্বালিয়ে ফোনে মিতার সঙ্গে কথা বলছে।",
+            "camera": "Medium shot; gentle push-in.",
+            "caption": "আজকে রোমান্টিক রাত!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "রাহাত চুল ঠিক করে, আয়নায় হাসির প্র্যাকটিস করে।",
+            "camera": "Quick mirror cuts; comic sparkle.",
+            "caption": null,
+            "sfx": "sparkle"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "মিতা ফোনে বলে, “একটা সুন্দর কথা বলো।”",
+            "camera": "Split-screen phone conversation.",
+            "caption": "শুনছি…",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "রাহাত বলতে শুরু করতেই বিদ্যুৎ চলে যায়।",
+            "camera": "Sudden cut to black; tiny phone glow.",
+            "caption": null,
+            "sfx": "power-down"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "অন্ধকারে রাহাত ভয় পেয়ে বলে, “তুমি আছো তো?”",
+            "camera": "Close-up; eyes wide in phone light.",
+            "caption": "এই অন্ধকার!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "মিতা ভাবে রাহাত আবেগে কথা বলছে; মিষ্টি করে উত্তর দেয়।",
+            "camera": "Split-screen; soft romantic framing.",
+            "caption": "আমি তো আছি!",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "রাহাত বলে, “না, আমি মশার কথা বলছি!”",
+            "camera": "Fast zoom on Rahat; mosquito buzz.",
+            "caption": null,
+            "sfx": "mosquito buzz"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "মিতা হেসে ওঠে; রাহাত মশা তাড়াতে থাকে।",
+            "camera": "Comedic flailing animation.",
+            "caption": null,
+            "sfx": "slap-slap"
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "রাহাতের মা বাইরে থেকে বলেন, “মোমবাতি কোথায়?”",
+            "camera": "Doorway silhouette; sudden reaction.",
+            "caption": "মা চলে এলো!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "রাহাত ফিসফিস করে বলে, “প্রেম পরে, আগে মশারি!”",
+            "camera": "Freeze-frame; playful end card.",
+            "caption": null,
+            "sfx": "comic sting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-02",
+      "folder": "story_02",
+      "number": 2,
+      "title": "মায়ের চপ্পল বনাম Wi-Fi",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "bedroom-gamer",
+      "audioFile": "videos/story_02/voice.wav",
+      "srtFile": "videos/story_02/voice.srt",
+      "mouthFile": "videos/story_02/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 2,
+        "title": "মায়ের চপ্পল বনাম Wi-Fi",
+        "topic": "A mother catches her child gaming instead of studying",
+        "visualStyle": "Colorful bedroom, neon gaming monitor, warm home interior. Use exaggerated reaction poses and quick comic cuts.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "sajib",
+            "nameBn": "সজীব",
+            "nameEn": "Sajib",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 16,
+            "look": "Teenage gamer, messy hair, headphones around the neck",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#c23b3b",
+              "bottom": "#33415c",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "headphones"
+          },
+          {
+            "id": "mother",
+            "nameBn": "মা",
+            "nameEn": "Mother",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 42,
+            "look": "Firm, quick-reacting mother with a chappal in hand",
+            "skin": "#a56a43",
+            "hair": "#241a16",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#2f7a4f",
+              "bottom": "#2f7a4f",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "teammate",
+            "nameBn": "গেমের সতীর্থ",
+            "nameEn": "Game teammate",
+            "role": "voice-only",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 16,
+            "look": "Voice from the phone only, shown as a headset icon",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#444444",
+              "bottom": "#333333",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[innocent] সজীব আজ খুব মন দিয়ে পড়তে বসেছে!",
+            "spokenText": "সজীব আজ খুব মন দিয়ে পড়তে বসেছে!",
+            "tags": [
+              "innocent"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[sneaky] তবে বইয়ের নিচে চলছে আসল মিশন—অনলাইন গেম!",
+            "spokenText": "তবে বইয়ের নিচে চলছে আসল মিশন, অনলাইন গেম!",
+            "tags": [
+              "sneaky"
+            ],
+            "emotion": "sneaky",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[shouting] সজীব চেঁচায়, কভার দে! কভার দে!",
+            "spokenText": "সজীব চেঁচায়, কভার দে! কভার দে!",
+            "tags": [
+              "shouting"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "sajib"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[suspicious] মা দরজা থেকে জিজ্ঞেস করলেন, পড়া হচ্ছে তো?",
+            "spokenText": "মা দরজা থেকে জিজ্ঞেস করলেন, পড়া হচ্ছে তো?",
+            "tags": [
+              "suspicious"
+            ],
+            "emotion": "sneaky",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[fake confidence] সজীব বলল, হ্যাঁ মা, ইতিহাস পড়ছি!",
+            "spokenText": "সজীব বলল, হ্যাঁ মা, ইতিহাস পড়ছি!",
+            "tags": [
+              "fake confidence"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "sajib"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[game voice] ঠিক তখন ফোন বলে উঠল, Enemy সামনে!",
+            "spokenText": "ঠিক তখন ফোন বলে উঠল, Enemy সামনে!",
+            "tags": [
+              "game voice"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "teammate"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[dramatic] মায়ের চোখে সব পরিষ্কার—হাতে চপ্পল, মুখে ঝড়!",
+            "spokenText": "মায়ের চোখে সব পরিষ্কার, হাতে চপ্পল, মুখে ঝড়!",
+            "tags": [
+              "dramatic"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[panicked] সজীব ফোন লুকাতে গিয়ে বইটাই উল্টো করে ফেলল!",
+            "spokenText": "সজীব ফোন লুকাতে গিয়ে বইটাই উল্টো করে ফেলল!",
+            "tags": [
+              "panicked"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[suspense] মা এবার সোজা Wi-Fi রাউটারের দিকে!",
+            "spokenText": "মা এবার সোজা Wi-Fi রাউটারের দিকে!",
+            "tags": [
+              "suspense"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[crying-comic] রাউটার বন্ধ! সজীবের শেষ কথা—মা, আমার টিম!",
+            "spokenText": "রাউটার বন্ধ! সজীবের শেষ কথা, মা, আমার টিম!",
+            "tags": [
+              "crying comic"
+            ],
+            "emotion": "cry",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "সজীব বই খুলে বসে, কিন্তু বইয়ের আড়ালে ফোন লুকানো।",
+            "camera": "Medium shot; slow push-in.",
+            "caption": "পড়তে বসেছি!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "সে হেডফোন পরে গেম চালু করে।",
+            "camera": "Close-up on phone; screen glow.",
+            "caption": null,
+            "sfx": "game start"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "গেমে সজীব চিৎকার করে, “কভার দে!”",
+            "camera": "Fast zoom; energetic gestures.",
+            "caption": "কভার দে!",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "মা দরজার বাইরে থেকে জিজ্ঞেস করেন, “পড়া হচ্ছে?”",
+            "camera": "Door opens slightly; suspense beat.",
+            "caption": null,
+            "sfx": "door creak"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "সজীব বইয়ের দিকে তাকিয়ে বলে, “হ্যাঁ মা, ইতিহাস!”",
+            "camera": "Awkward smile; phone hidden.",
+            "caption": "ইতিহাস পড়ছি!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "ফোন থেকে গেমের আওয়াজ: “Enemy সামনে!”",
+            "camera": "Close-up on phone speaker.",
+            "caption": null,
+            "sfx": "game alert"
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "মায়ের চোখ সরু হয়; তিনি চপ্পল হাতে ঘরে ঢোকেন।",
+            "camera": "Dramatic low-angle entrance.",
+            "caption": null,
+            "sfx": "dramatic sting"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "সজীব ফোন লুকাতে গিয়ে বই উল্টো করে ফেলে।",
+            "camera": "Quick slapstick movement.",
+            "caption": "ধরা!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "মা Wi-Fi রাউটারের দিকে এগিয়ে যান।",
+            "camera": "Slow-motion reach; Sজীবের আতঙ্ক.",
+            "caption": null,
+            "sfx": "suspense heartbeat"
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "মা রাউটার বন্ধ করেন; সজীব বলে, “মা, আমার টিম!”",
+            "camera": "Freeze-frame on shocked face.",
+            "caption": "Connection lost!",
+            "sfx": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-03",
+      "folder": "story_03",
+      "number": 3,
+      "title": "পরীক্ষার আগের রাত",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "study-night",
+      "audioFile": "videos/story_03/voice.wav",
+      "srtFile": "videos/story_03/voice.srt",
+      "mouthFile": "videos/story_03/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 3,
+        "title": "পরীক্ষার আগের রাত",
+        "topic": "Last-minute exam panic",
+        "visualStyle": "Late-night blue lighting, desk lamp yellow glow, messy study desk. Use fast montage and exaggerated panic.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "nabil",
+            "nameBn": "নাবিল",
+            "nameEn": "Nabil",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 19,
+            "look": "Exam-panicked student, messy hair, books everywhere",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#e8e8e8",
+              "bottom": "#3a3f4a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "friend",
+            "nameBn": "বন্ধু",
+            "nameEn": "Friend",
+            "role": "support",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 19,
+            "look": "Calm friend who finished studying early, neat hair",
+            "skin": "#d9a273",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#5b7fb5",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "mother",
+            "nameBn": "মা",
+            "nameEn": "Mother",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 48,
+            "look": "Caring mother who keeps nagging about sleep",
+            "skin": "#a56a43",
+            "hair": "#2a2220",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#8c2f4a",
+              "bottom": "#8c2f4a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[worried] কাল নাবিলের পরীক্ষা, আর আজই তার পড়ার কথা মনে পড়েছে!",
+            "spokenText": "কাল নাবিলের পরীক্ষা, আর আজই তার পড়ার কথা মনে পড়েছে!",
+            "tags": [
+              "worried"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 10
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[shocked] বইয়ের পাহাড় দেখে নাবিলের মাথা ঘুরে গেল!",
+            "spokenText": "বইয়ের পাহাড় দেখে নাবিলের মাথা ঘুরে গেল!",
+            "tags": [
+              "shocked"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[fast] এক অধ্যায় খুলে দেখে—আরে, এত কিছু বাকি!",
+            "spokenText": "এক অধ্যায় খুলে দেখে, আরে, এত কিছু বাকি!",
+            "tags": [
+              "fast"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[casual] বন্ধু ফোনে বলল, ভাই, আমার তো সব শেষ!",
+            "spokenText": "বন্ধু ফোনে বলল, ভাই, আমার তো সব শেষ!",
+            "tags": [
+              "casual"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "friend"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[fake confidence] নাবিলও বলল, আমারও শেষ… কিন্তু আসলে কিছুই শুরু হয়নি!",
+            "spokenText": "নাবিলও বলল, আমারও শেষ… কিন্তু আসলে কিছুই শুরু হয়নি!",
+            "tags": [
+              "fake confidence"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "nabil"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 4,
+            "wordCount": 9
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[sleepy] চা খেয়ে পড়তে বসে, কিন্তু চোখ দুটো বন্ধ হয়ে আসে!",
+            "spokenText": "চা খেয়ে পড়তে বসে, কিন্তু চোখ দুটো বন্ধ হয়ে আসে!",
+            "tags": [
+              "sleepy"
+            ],
+            "emotion": "sleepy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 10
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[motherly] মা বললেন, এখন ঘুমা, সকালে উঠে পড়িস!",
+            "spokenText": "মা বললেন, এখন ঘুমা, সকালে উঠে পড়িস!",
+            "tags": [
+              "motherly"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[sleepy] নাবিল বইকে বালিশ বানিয়ে ঘুমিয়ে গেল!",
+            "spokenText": "নাবিল বইকে বালিশ বানিয়ে ঘুমিয়ে গেল!",
+            "tags": [
+              "sleepy"
+            ],
+            "emotion": "sleepy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[sudden panic] সকালে অ্যালার্ম বাজতেই সে লাফ দিয়ে উঠল!",
+            "spokenText": "সকালে অ্যালার্ম বাজতেই সে লাফ দিয়ে উঠল!",
+            "tags": [
+              "sudden panic"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[desperate] প্রশ্ন দেখে নাবিলের একটাই কথা—এই অধ্যায় তো পড়িই নাই!",
+            "spokenText": "প্রশ্ন দেখে নাবিলের একটাই কথা, এই অধ্যায় তো পড়িই নাই!",
+            "tags": [
+              "desperate"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 10
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "দেয়ালে ক্যালেন্ডার: কাল পরীক্ষা। নাবিল ঘড়ির দিকে তাকায়।",
+            "camera": "Close-up calendar to worried face.",
+            "caption": "কাল পরীক্ষা!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "বইয়ের স্তূপ দেখে নাবিল হতবাক।",
+            "camera": "Wide shot; books tower comically.",
+            "caption": null,
+            "sfx": "gasp"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "সে বই খুলে প্রথম অধ্যায় দেখে, তারপর দ্রুত পাতা ওল্টায়।",
+            "camera": "Fast page-flip montage.",
+            "caption": "এত কিছু!",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "বন্ধু ফোনে বলে, “আমি সব শেষ!”",
+            "camera": "Split-screen call.",
+            "caption": "সব শেষ!",
+            "sfx": null
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "নাবিল বলে, “আমিও শেষ!”",
+            "camera": "Close-up; fake smile.",
+            "caption": null,
+            "sfx": "nervous laugh"
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "নাবিল কফি/চা খেয়ে পড়তে বসে, চোখ ঢুলে পড়ে।",
+            "camera": "Side shot; head bobbing.",
+            "caption": "ঘুম আসছে…",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "মা এসে বলেন, “এখন ঘুমা, সকালে পড়িস।”",
+            "camera": "Doorway shot.",
+            "caption": "ঘুমাতে আয়!",
+            "sfx": null
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "নাবিল বইয়ের ওপর মাথা রেখে ঘুমিয়ে পড়ে।",
+            "camera": "Slow push-in; book becomes pillow.",
+            "caption": null,
+            "sfx": "snore"
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "সকালে অ্যালার্ম; নাবিল লাফিয়ে ওঠে।",
+            "camera": "Sudden zoom and shake.",
+            "caption": null,
+            "sfx": "alarm"
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "প্রশ্নপত্র দেখে বলে, “এই অধ্যায় তো খুলিই নাই!”",
+            "camera": "Freeze-frame; comic despair.",
+            "caption": "আমি শেষ!",
+            "sfx": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-04",
+      "folder": "story_04",
+      "number": 4,
+      "title": "বিরিয়ানির রান নিয়ে যুদ্ধ!",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "dining-room",
+      "audioFile": "videos/story_04/voice.wav",
+      "srtFile": "videos/story_04/voice.srt",
+      "mouthFile": "videos/story_04/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 4,
+        "title": "বিরিয়ানির রান নিয়ে যুদ্ধ!",
+        "topic": "Family members fight over the chicken leg piece",
+        "visualStyle": "Rich biryani gold, warm dining-room colors, appetizing food close-ups. Make the leg piece visually dramatic like a trophy.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "arif",
+            "nameBn": "আরিফ",
+            "nameEn": "Arif",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 22,
+            "look": "Food lover with a round face, eyes always on the leg piece",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#2f6fa8",
+              "bottom": "#3a3a3a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "babu",
+            "nameBn": "বাবু",
+            "nameEn": "Babu",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 17,
+            "look": "Younger, equally greedy brother in a check shirt",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#b5532f",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "mother",
+            "nameBn": "মা",
+            "nameEn": "Mother",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 46,
+            "look": "Calm boss of the dining table, serving spoon in hand",
+            "skin": "#a56a43",
+            "hair": "#2a2220",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#d9822b",
+              "bottom": "#d9822b",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[excited] আজ বাসায় বিরিয়ানি! সবার চোখ শুধু হাঁড়ির দিকে!",
+            "spokenText": "আজ বাসায় বিরিয়ানি! সবার চোখ শুধু হাঁড়ির দিকে!",
+            "tags": [
+              "excited"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[dreamy] আর হাঁড়ির ভেতর সোনার মতো ঝলমল করছে একটা রান পিস!",
+            "spokenText": "আর হাঁড়ির ভেতর সোনার মতো ঝলমল করছে একটা রান পিস!",
+            "tags": [
+              "dreamy"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 10
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[competitive] আরিফ আর বাবু একসঙ্গে হাত বাড়াল!",
+            "spokenText": "আরিফ আর বাবু একসঙ্গে হাত বাড়াল!",
+            "tags": [
+              "competitive"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[suspense] দুজনের চোখে চোখ—শুরু হলো নীরব যুদ্ধ!",
+            "spokenText": "দুজনের চোখে চোখ, শুরু হলো নীরব যুদ্ধ!",
+            "tags": [
+              "suspense"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[confident] আরিফ বলল, আমি বড়, রান আমার!",
+            "spokenText": "আরিফ বলল, আমি বড়, রান আমার!",
+            "tags": [
+              "confident"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "arif"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[innocent] বাবু বলল, আমি ছোট, তাই রান আমার!",
+            "spokenText": "বাবু বলল, আমি ছোট, তাই রান আমার!",
+            "tags": [
+              "innocent"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "babu"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[surprised] কিন্তু মা চুপচাপ রান পিসটা নিজের প্লেটে তুলে নিলেন!",
+            "spokenText": "কিন্তু মা চুপচাপ রান পিসটা নিজের প্লেটে তুলে নিলেন!",
+            "tags": [
+              "surprised"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[laughing] দুই যোদ্ধা বুঝল, আসল বস তো মা!",
+            "spokenText": "দুই যোদ্ধা বুঝল, আসল বস তো মা!",
+            "tags": [
+              "laughing"
+            ],
+            "emotion": "laugh",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[pleading] দুজন একসঙ্গে বলল, মা, আমাদেরটা?",
+            "spokenText": "দুজন একসঙ্গে বলল, মা, আমাদেরটা?",
+            "tags": [
+              "pleading"
+            ],
+            "emotion": "sad",
+            "speakerIds": [
+              "arif",
+              "babu"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 5,
+            "wordCount": 5
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[strict] মা বললেন, আগে সালাদ খাও! যুদ্ধ শেষ, মন খারাপ শুরু!",
+            "spokenText": "মা বললেন, আগে সালাদ খাও! যুদ্ধ শেষ, মন খারাপ শুরু!",
+            "tags": [
+              "strict"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 5,
+            "wordCount": 10
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "টেবিলে বিরিয়ানির বড় হাঁড়ি রাখা। সবাই তাকিয়ে আছে।",
+            "camera": "Food hero shot; slow zoom.",
+            "caption": "বিরিয়ানি!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "মা প্লেটে বিরিয়ানি দিচ্ছেন; রান পিস দেখা যায়।",
+            "camera": "Close-up on chicken leg.",
+            "caption": null,
+            "sfx": "angelic sparkle"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "আরিফ ও বাবু একসঙ্গে রান পিসের দিকে হাত বাড়ায়।",
+            "camera": "Split close-up; dramatic pause.",
+            "caption": "ওটা আমার!",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "দুজন হাত থামিয়ে একে অন্যের দিকে তাকায়।",
+            "camera": "Extreme close-up eyes.",
+            "caption": null,
+            "sfx": "western standoff"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "আরিফ বলে, “আমি বড়, তাই আমার!”",
+            "camera": "Medium shot; proud pose.",
+            "caption": "বড় ভাই!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "বাবু বলে, “আমি ছোট, তাই আমার!”",
+            "camera": "Quick cut; innocent face.",
+            "caption": "ছোট ভাই!",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "মা রান পিস তুলে নিজের প্লেটে রাখেন।",
+            "camera": "Sudden camera pan to mother.",
+            "caption": null,
+            "sfx": "record scratch"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "দুজন হতভম্ব; মা শান্তভাবে খেতে থাকেন।",
+            "camera": "Reaction close-ups.",
+            "caption": "মা জিতে গেলেন!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "আরিফ ও বাবু একসঙ্গে বলেন, “আমাদেরটা?”",
+            "camera": "Two-shot; pleading faces.",
+            "caption": "একটু দেন!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "মা বলেন, “আগে সালাদ খাও!” দুজনের মুখ ঝুলে যায়।",
+            "camera": "Freeze-frame on disappointed faces.",
+            "caption": null,
+            "sfx": "comic fail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-05",
+      "folder": "story_05",
+      "number": 5,
+      "title": "রিকশাওয়ালার সঙ্গে ভাড়া যুদ্ধ",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "street",
+      "audioFile": "videos/story_05/voice.wav",
+      "srtFile": "videos/story_05/voice.srt",
+      "mouthFile": "videos/story_05/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 5,
+        "title": "রিকশাওয়ালার সঙ্গে ভাড়া যুদ্ধ",
+        "topic": "A funny fare negotiation",
+        "visualStyle": "Busy South Asian street, colorful rickshaw, bright daytime lighting. Use expressive hand gestures and quick street-reaction cuts.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "tanmoy",
+            "nameBn": "তন্ময়",
+            "nameEn": "Tanmoy",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 22,
+            "look": "Bargaining passenger with a backpack",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "side-part",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#4a7c59",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "backpack"
+          },
+          {
+            "id": "puller",
+            "nameBn": "রিকশাওয়ালা",
+            "nameEn": "Rickshaw puller",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "middle-aged",
+            "ageYears": 50,
+            "look": "Thin, wise puller with grey stubble, vest, checked lungi and a gamchha",
+            "skin": "#8d5a3b",
+            "hair": "#8c8a88",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "vest",
+              "top": "#d8d3c4",
+              "bottom": "#3f6b8c",
+              "shoes": "#6b4a2b"
+            },
+            "accessory": "gamchha"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[casual] তন্ময় রাস্তায় রিকশা থামিয়ে বলল, ভাই, যাবেন?",
+            "spokenText": "তন্ময় রাস্তায় রিকশা থামিয়ে বলল, ভাই, যাবেন?",
+            "tags": [
+              "casual"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "tanmoy"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[matter-of-fact] রিকশাওয়ালা বললেন, যাব, ভাড়া আশি টাকা!",
+            "spokenText": "রিকশাওয়ালা বললেন, যাব, ভাড়া আশি টাকা!",
+            "tags": [
+              "matter of fact"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "puller"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[shocked] তন্ময় বলল, আশি টাকা! এত দূর নাকি?",
+            "spokenText": "তন্ময় বলল, আশি টাকা! এত দূর নাকি?",
+            "tags": [
+              "shocked"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [
+              "tanmoy"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[explaining] রিকশাওয়ালা দেখালেন, সামনে জ্যাম আর রাস্তার অবস্থা!",
+            "spokenText": "রিকশাওয়ালা দেখালেন, সামনে জ্যাম আর রাস্তার অবস্থা!",
+            "tags": [
+              "explaining"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[bargaining] তন্ময় বলল, পঞ্চাশ টাকা দেন, ফাইনাল!",
+            "spokenText": "তন্ময় বলল, পঞ্চাশ টাকা দেন, ফাইনাল!",
+            "tags": [
+              "bargaining"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "tanmoy"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 6,
+            "wordCount": 6
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[dry humor] রিকশাওয়ালা বললেন, তাহলে আপনি চালান, আমি বসি!",
+            "spokenText": "রিকশাওয়ালা বললেন, তাহলে আপনি চালান, আমি বসি!",
+            "tags": [
+              "dry humor"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "puller"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[awkward] তন্ময় চুপ, পেছনে গাড়ির হর্ন বাজতেই থাকল!",
+            "spokenText": "তন্ময় চুপ, পেছনে গাড়ির হর্ন বাজতেই থাকল!",
+            "tags": [
+              "awkward"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[hopeful] সে আবার বলল, আচ্ছা, ষাট টাকা দিই!",
+            "spokenText": "সে আবার বলল, আচ্ছা, ষাট টাকা দিই!",
+            "tags": [
+              "hopeful"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "tanmoy"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[clever] রিকশাওয়ালা বললেন, ঠিক আছে, জ্যামটা আপনি ঠেলবেন!",
+            "spokenText": "রিকশাওয়ালা বললেন, ঠিক আছে, জ্যামটা আপনি ঠেলবেন!",
+            "tags": [
+              "clever"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "puller"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[laughing] তন্ময় বুঝল, দরদামে আজ তারই পকেট হালকা হলো!",
+            "spokenText": "তন্ময় বুঝল, দরদামে আজ তারই পকেট হালকা হলো!",
+            "tags": [
+              "laughing"
+            ],
+            "emotion": "laugh",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "তন্ময় রাস্তার পাশে রিকশা থামায়।",
+            "camera": "Wide street establishing shot.",
+            "caption": "ভাই, যাবেন?",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "গন্তব্য শুনে রিকশাওয়ালা ভাড়া বলেন।",
+            "camera": "Two-shot; hand gesture.",
+            "caption": "ভাড়া ৮০ টাকা।",
+            "sfx": null
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "তন্ময় অবাক হয়ে বলে, “এত দূর নাকি?”",
+            "camera": "Quick zoom on passenger.",
+            "caption": "অনেক বেশি!",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "রিকশাওয়ালা রাস্তার জ্যাম দেখান।",
+            "camera": "Pan to traffic jam.",
+            "caption": null,
+            "sfx": "horns"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "তন্ময় বলে, “৫০ দেন!”",
+            "camera": "Close-up; bargaining fingers.",
+            "caption": "৫০ টাকা!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "রিকশাওয়ালা বলেন, “তাহলে আপনি চালান!”",
+            "camera": "Deadpan close-up.",
+            "caption": null,
+            "sfx": "comedic pause"
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "তন্ময় চুপ; পেছনে গাড়ির হর্ন।",
+            "camera": "Awkward silence; traffic movement.",
+            "caption": null,
+            "sfx": "horn"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "তন্ময় ৬০ টাকা প্রস্তাব করে।",
+            "camera": "Medium shot; hopeful smile.",
+            "caption": "শেষ ৬০!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "রিকশাওয়ালা বলেন, “ঠিক আছে, কিন্তু জ্যাম আপনি ঠেলবেন!”",
+            "camera": "Quick reaction zoom.",
+            "caption": "ঠেলবেন কিন্তু!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "তন্ময় নিজেই রিকশা ঠেলার ভঙ্গি করে; দুজন হেসে ওঠে।",
+            "camera": "Wide comic ending.",
+            "caption": null,
+            "sfx": "laugh sting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-06",
+      "folder": "story_06",
+      "number": 6,
+      "title": "বিয়ের বুফেতে মহাযুদ্ধ",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "wedding-hall",
+      "audioFile": "videos/story_06/voice.wav",
+      "srtFile": "videos/story_06/voice.srt",
+      "mouthFile": "videos/story_06/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 6,
+        "title": "বিয়ের বুফেতে মহাযুদ্ধ",
+        "topic": "Guests rush to the wedding buffet",
+        "visualStyle": "Festive wedding lights, colorful decorations, warm gold and red. Exaggerated slow motion for the buffet rush.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "shuvo",
+            "nameBn": "শুভ",
+            "nameEn": "Shuvo",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 25,
+            "look": "Food-loving wedding guest in a maroon panjabi",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "side-part",
+            "outfit": {
+              "kind": "panjabi",
+              "top": "#7a1f3d",
+              "bottom": "#e9e4d4",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "friend",
+            "nameBn": "বন্ধু",
+            "nameEn": "Friend",
+            "role": "support",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 25,
+            "look": "Rival friend in a blue panjabi",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "panjabi",
+              "top": "#1f4e8c",
+              "bottom": "#e9e4d4",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "staff",
+            "nameBn": "বুফে কর্মী",
+            "nameEn": "Buffet staff",
+            "role": "support",
+            "gender": "male",
+            "ageGroup": "adult",
+            "ageYears": 30,
+            "look": "Polite server in a white apron and cap",
+            "skin": "#8d5a3b",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#f2f2f2",
+              "bottom": "#2b2b2b",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "cap"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[excited] বিয়েবাড়িতে শুভর চোখে শুধু একটাই লক্ষ্য—বুফে!",
+            "spokenText": "বিয়েবাড়িতে শুভর চোখে শুধু একটাই লক্ষ্য, বুফে!",
+            "tags": [
+              "excited"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[announcer] মাইকে ঘোষণা হলো, খাবার পরিবেশন শুরু!",
+            "spokenText": "মাইকে ঘোষণা হলো, খাবার পরিবেশন শুরু!",
+            "tags": [
+              "announcer"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[competitive] শুভ প্লেট হাতে এমন প্রস্তুতি নিল, যেন দৌড় প্রতিযোগিতা!",
+            "spokenText": "শুভ প্লেট হাতে এমন প্রস্তুতি নিল, যেন দৌড় প্রতিযোগিতা!",
+            "tags": [
+              "competitive"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[energetic] ঘোষণা শেষ, আর সবাই ছুটল খাবারের টেবিলে!",
+            "spokenText": "ঘোষণা শেষ, আর সবাই ছুটল খাবারের টেবিলে!",
+            "tags": [
+              "energetic"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[shocked] গিয়ে দেখে বিরিয়ানির সামনে বিশাল লাইন!",
+            "spokenText": "গিয়ে দেখে বিরিয়ানির সামনে বিশাল লাইন!",
+            "tags": [
+              "shocked"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[betrayed] এর মধ্যে নিজের বন্ধুই পাশ কাটিয়ে আগে খাবার নিল!",
+            "spokenText": "এর মধ্যে নিজের বন্ধুই পাশ কাটিয়ে আগে খাবার নিল!",
+            "tags": [
+              "betrayed"
+            ],
+            "emotion": "sad",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[greedy] শুভ প্লেটে এত খাবার তুলল যে প্লেট কাঁপতে লাগল!",
+            "spokenText": "শুভ প্লেটে এত খাবার তুলল যে প্লেট কাঁপতে লাগল!",
+            "tags": [
+              "greedy"
+            ],
+            "emotion": "sneaky",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[suspense] এক টুকরো মাংস পড়ে যাচ্ছিল, কোনোমতে বাঁচাল!",
+            "spokenText": "এক টুকরো মাংস পড়ে যাচ্ছিল, কোনোমতে বাঁচাল!",
+            "tags": [
+              "suspense"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[polite] কর্মী বললেন, ভাই, অন্যদেরও একটু নিতে দেন!",
+            "spokenText": "কর্মী বললেন, ভাই, অন্যদেরও একটু নিতে দেন!",
+            "tags": [
+              "polite"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "staff"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[disappointed] শুভ বসে বুঝল—এত যুদ্ধ করে চামচ আনতেই ভুলে গেছে!",
+            "spokenText": "শুভ বসে বুঝল, এত যুদ্ধ করে চামচ আনতেই ভুলে গেছে!",
+            "tags": [
+              "disappointed"
+            ],
+            "emotion": "sad",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 10
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "বিয়ের মঞ্চ, অতিথিরা গল্প করছে; শুভ খাবারের টেবিল খুঁজছে।",
+            "camera": "Wide establishing shot.",
+            "caption": "খাবার কোথায়?",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "বুফে খোলার ঘোষণা হয়।",
+            "camera": "Close-up on microphone.",
+            "caption": null,
+            "sfx": "mic announcement"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "শুভ প্লেট হাতে দৌড়ের প্রস্তুতি নেয়।",
+            "camera": "Low-angle athletic stance.",
+            "caption": "Ready!",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "সবাই একসঙ্গে বুফের দিকে ছুটে যায়।",
+            "camera": "Wide slow-motion rush.",
+            "caption": null,
+            "sfx": "crowd whoosh"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "শুভ বিরিয়ানি নিতে গিয়ে সামনে লম্বা লাইন দেখে।",
+            "camera": "POV reveal; exaggerated line.",
+            "caption": "এত লাইন!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "বন্ধু পাশ দিয়ে ঢুকে আগে খাবার নেয়।",
+            "camera": "Quick side pan.",
+            "caption": "বন্ধু না শত্রু?",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "শুভ প্লেটে অতিরিক্ত খাবার তুলতে গিয়ে ভারসাম্য হারায়।",
+            "camera": "Wobble animation.",
+            "caption": null,
+            "sfx": "wobble"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "প্লেটের খাবার পড়ে যাওয়ার উপক্রম; শুভ সামলায়।",
+            "camera": "Close-up; dramatic slow motion.",
+            "caption": "বাঁচাও!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "কর্মী বলেন, “ভাই, পেছনের লোকদেরও নিতে দেন!”",
+            "camera": "Medium shot; polite stop gesture.",
+            "caption": "একটু আস্তে!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "শুভ প্লেট নিয়ে বসে দেখে চামচ আনতে ভুলেছে।",
+            "camera": "Close-up; deadpan expression.",
+            "caption": null,
+            "sfx": "comic sting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-07",
+      "folder": "story_07",
+      "number": 7,
+      "title": "ফোনের চার্জ ১%!",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "city-street",
+      "audioFile": "videos/story_07/voice.wav",
+      "srtFile": "videos/story_07/voice.srt",
+      "mouthFile": "videos/story_07/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 7,
+        "title": "ফোনের চার্জ ১%!",
+        "topic": "Phone battery dies at the worst possible moment",
+        "visualStyle": "Modern city street, bright phone screen glow, red low-battery warning. Use dramatic close-ups and countdown graphics.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "roni",
+            "nameBn": "রনি",
+            "nameEn": "Roni",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 21,
+            "look": "Phone-addicted young man in a hoodie",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "hoodie",
+              "top": "#5b4b8a",
+              "bottom": "#2b2b2b",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "friend",
+            "nameBn": "বন্ধু",
+            "nameEn": "Friend",
+            "role": "support",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 21,
+            "look": "Grinning friend in a denim jacket",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#3b6ea5",
+              "bottom": "#33415c",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "shopkeeper",
+            "nameBn": "দোকানদার",
+            "nameEn": "Shopkeeper",
+            "role": "extra",
+            "gender": "male",
+            "ageGroup": "middle-aged",
+            "ageYears": 45,
+            "look": "Optional cameo, mustache and shop apron",
+            "skin": "#a56a43",
+            "hair": "#2b1d16",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#8a8f3a",
+              "bottom": "#3a3a3a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "mustache"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[casual] রনি রাস্তা দিয়ে হাঁটছে, আর ফোনে ভিডিও দেখছে!",
+            "spokenText": "রনি রাস্তা দিয়ে হাঁটছে, আর ফোনে ভিডিও দেখছে!",
+            "tags": [
+              "casual"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[worried] হঠাৎ মনে পড়ল, চার্জার তো বাসায় ফেলে এসেছে!",
+            "spokenText": "হঠাৎ মনে পড়ল, চার্জার তো বাসায় ফেলে এসেছে!",
+            "tags": [
+              "worried"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[dramatic] স্ক্রিনে ভেসে উঠল—ব্যাটারি মাত্র এক পার্সেন্ট!",
+            "spokenText": "স্ক্রিনে ভেসে উঠল, ব্যাটারি মাত্র এক পার্সেন্ট!",
+            "tags": [
+              "dramatic"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[helpful] বন্ধু বলল, আমার ফোন দিয়ে দরকারি কলটা কর!",
+            "spokenText": "বন্ধু বলল, আমার ফোন দিয়ে দরকারি কলটা কর!",
+            "tags": [
+              "helpful"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "friend"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[confident] রনি বলল, আগে একটা শেষ সেলফি তুলি!",
+            "spokenText": "রনি বলল, আগে একটা শেষ সেলফি তুলি!",
+            "tags": [
+              "confident"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "roni"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[shocked] ক্যামেরা খুলতেই ফোনের স্ক্রিন অন্ধকার!",
+            "spokenText": "ক্যামেরা খুলতেই ফোনের স্ক্রিন অন্ধকার!",
+            "tags": [
+              "shocked"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 5
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[desperate] রনি চিৎকার করল, আমার ফোন! আমার দুনিয়া!",
+            "spokenText": "রনি চিৎকার করল, আমার ফোন! আমার দুনিয়া!",
+            "tags": [
+              "desperate"
+            ],
+            "emotion": "scared",
+            "speakerIds": [
+              "roni"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[teasing] বন্ধু বলল, এবার ফোন ছাড়া মানুষের সঙ্গে কথা বল!",
+            "spokenText": "বন্ধু বলল, এবার ফোন ছাড়া মানুষের সঙ্গে কথা বল!",
+            "tags": [
+              "teasing"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "friend"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 9,
+            "wordCount": 9
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[surprised] রনি চারপাশ দেখে বুঝল, পৃথিবীটাও বেশ সুন্দর!",
+            "spokenText": "রনি চারপাশ দেখে বুঝল, পৃথিবীটাও বেশ সুন্দর!",
+            "tags": [
+              "surprised"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[sneaky] তারপরই বলল, সুন্দর তো… এবার তোর ফোনে হটস্পট দে!",
+            "spokenText": "তারপরই বলল, সুন্দর তো… এবার তোর ফোনে হটস্পট দে!",
+            "tags": [
+              "sneaky"
+            ],
+            "emotion": "sneaky",
+            "speakerIds": [
+              "roni"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 4,
+            "wordCount": 9
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "রনি ফোনে ভিডিও দেখছে; ব্যাটারি ৫%।",
+            "camera": "Over-shoulder phone close-up.",
+            "caption": "Battery 5%",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "সে চার্জারের কথা মনে করে পকেট খোঁজে।",
+            "camera": "Quick pocket-search montage.",
+            "caption": "চার্জার কই?",
+            "sfx": null
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "স্ক্রিনে ব্যাটারি ১% দেখায়।",
+            "camera": "Extreme close-up; red warning.",
+            "caption": null,
+            "sfx": "warning beep"
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "বন্ধু বলে, “আমার ফোন দিয়ে কল কর।”",
+            "camera": "Two-shot.",
+            "caption": "আমারটা নে!",
+            "sfx": null
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "রনি বলে, “না, আগে একটা ছবি!”",
+            "camera": "Selfie pose; comic confidence.",
+            "caption": "একটা সেলফি!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "ক্যামেরা খুলতেই ফোনের স্ক্রিন নিভে যায়।",
+            "camera": "Screen fades to black.",
+            "caption": null,
+            "sfx": "power-off"
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "রনি হতভম্ব; নিজের প্রতিফলন কালো স্ক্রিনে দেখে।",
+            "camera": "Close-up reaction.",
+            "caption": "নাаа!",
+            "sfx": null
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "বন্ধু বলে, “এবার মানুষের সঙ্গে কথা বল!”",
+            "camera": "Medium shot; friend grins.",
+            "caption": "ফোন ছাড়া জীবন!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "রনি চারপাশে তাকিয়ে প্রথমবার রাস্তা খেয়াল করে।",
+            "camera": "Wide reveal; birds and street.",
+            "caption": null,
+            "sfx": "birds"
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "সে বলে, “আরে, পৃথিবীটা তো সুন্দর!” তারপর বন্ধুর ফোন চায়।",
+            "camera": "Comic punchline; freeze-frame.",
+            "caption": "হটস্পট দে!",
+            "sfx": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-08",
+      "folder": "story_08",
+      "number": 8,
+      "title": "টিউশন স্যারের অদ্ভুত অঙ্ক",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "tuition-room",
+      "audioFile": "videos/story_08/voice.wav",
+      "srtFile": "videos/story_08/voice.srt",
+      "mouthFile": "videos/story_08/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 8,
+        "title": "টিউশন স্যারের অদ্ভুত অঙ্ক",
+        "topic": "A tutor's confusing mango arithmetic",
+        "visualStyle": "Small study room, chalkboard green, warm desk lamp. Use floating mango illustrations and visual math jokes.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "palash",
+            "nameBn": "পলাশ",
+            "nameEn": "Palash",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 14,
+            "look": "Confused but witty student in a school uniform",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "uniform",
+              "top": "#e9eef5",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "sir",
+            "nameBn": "টিউশন স্যার",
+            "nameEn": "Tuition sir",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "middle-aged",
+            "ageYears": 45,
+            "look": "Confident tutor with glasses, tucked shirt and chalk dust",
+            "skin": "#b07548",
+            "hair": "#2b1d16",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "shirt",
+              "top": "#6f8fb5",
+              "bottom": "#3a3a3a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "glasses"
+          },
+          {
+            "id": "mother",
+            "nameBn": "পলাশের মা",
+            "nameEn": "Palash's mother",
+            "role": "offscreen",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 40,
+            "look": "Listens from behind the door",
+            "skin": "#a56a43",
+            "hair": "#241a16",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#7a5aa6",
+              "bottom": "#7a5aa6",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[serious] টিউশন স্যার আজ পলাশকে অঙ্ক শেখাতে বসেছেন!",
+            "spokenText": "টিউশন স্যার আজ পলাশকে অঙ্ক শেখাতে বসেছেন!",
+            "tags": [
+              "serious"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[teacher voice] স্যার বললেন, ধরো তোমার কাছে পাঁচটা আম আছে!",
+            "spokenText": "স্যার বললেন, ধরো তোমার কাছে পাঁচটা আম আছে!",
+            "tags": [
+              "teacher voice"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "sir"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[explaining] আমি তোমার কাছ থেকে দুইটা আম নিয়ে নিলাম!",
+            "spokenText": "আমি তোমার কাছ থেকে দুইটা আম নিয়ে নিলাম!",
+            "tags": [
+              "explaining"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "sir"
+            ],
+            "quoteStartWord": 0,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[confident] পলাশ বলল, তাহলে আমার কাছে তিনটা আম থাকে!",
+            "spokenText": "পলাশ বলল, তাহলে আমার কাছে তিনটা আম থাকে!",
+            "tags": [
+              "confident"
+            ],
+            "emotion": "happy",
+            "speakerIds": [
+              "palash"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[correcting] স্যার বললেন, না না, আমি তো নিয়েছি, তুমি দিলে কেন?",
+            "spokenText": "স্যার বললেন, না না, আমি তো নিয়েছি, তুমি দিলে কেন?",
+            "tags": [
+              "correcting"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "sir"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 10,
+            "wordCount": 10
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[confused] পলাশের মাথায় তখন হাজারটা প্রশ্ন ঘুরছে!",
+            "spokenText": "পলাশের মাথায় তখন হাজারটা প্রশ্ন ঘুরছে!",
+            "tags": [
+              "confused"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[teacher voice] স্যার আবার বললেন, আমার হাতে দুইটা, তোমার কাছে কয়টা?",
+            "spokenText": "স্যার আবার বললেন, আমার হাতে দুইটা, তোমার কাছে কয়টা?",
+            "tags": [
+              "teacher voice"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "sir"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 9,
+            "wordCount": 9
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[dry humor] পলাশ বলল, আগে আমার আমগুলো ফেরত দেন!",
+            "spokenText": "পলাশ বলল, আগে আমার আমগুলো ফেরত দেন!",
+            "tags": [
+              "dry humor"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "palash"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[surprised] স্যার চুপ, বোর্ডের আমও যেন অবাক!",
+            "spokenText": "স্যার চুপ, বোর্ডের আমও যেন অবাক!",
+            "tags": [
+              "surprised"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[laughing] শেষে স্যার বললেন, আজ অঙ্ক বাদ, আম খাওয়াই ভালো!",
+            "spokenText": "শেষে স্যার বললেন, আজ অঙ্ক বাদ, আম খাওয়াই ভালো!",
+            "tags": [
+              "laughing"
+            ],
+            "emotion": "laugh",
+            "speakerIds": [
+              "sir"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 9,
+            "wordCount": 9
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "স্যার বোর্ডে বড় করে অঙ্ক লেখেন; পলাশ খাতা খুলে বসে।",
+            "camera": "Wide classroom-style shot.",
+            "caption": "আজ অঙ্ক!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "স্যার বলেন, “তোমার কাছে পাঁচটা আম আছে।”",
+            "camera": "Board graphic: 5 mangoes.",
+            "caption": "৫টা আম",
+            "sfx": null
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "স্যার আরও বলেন, “আমি দুইটা নিলাম।”",
+            "camera": "Two mangoes fly away.",
+            "caption": "২টা গেল",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "পলাশ উত্তর দেয়, “তাহলে তিনটা থাকে।”",
+            "camera": "Close-up; confident smile.",
+            "caption": "উত্তর: ৩",
+            "sfx": null
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "স্যার মাথা নাড়িয়ে বলেন, “না, আমি তো আম নিয়েছি, তুমি দিলে কেন?”",
+            "camera": "Dramatic zoom on teacher.",
+            "caption": "ভুল!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "পলাশ বিভ্রান্ত হয়ে খাতা দেখে।",
+            "camera": "Swirling question marks.",
+            "caption": "কীভাবে?",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "স্যার বলেন, “আমার হাতে এখন দুইটা, তোমার কাছে কয়টা?”",
+            "camera": "Teacher holds mangoes.",
+            "caption": "এবার বলো!",
+            "sfx": null
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "পলাশ বলে, “আপনার হাত থেকে আগে ফেরত দেন!”",
+            "camera": "Deadpan student reaction.",
+            "caption": null,
+            "sfx": "record scratch"
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "স্যার চুপ; বোর্ডের আমগুলোও যেন অবাক।",
+            "camera": "Freeze; mango blink animation.",
+            "caption": "স্যারও চুপ!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "স্যার বলেন, “আজকে অঙ্ক বাদ, আম খাই!”",
+            "camera": "Both laugh; playful ending.",
+            "caption": null,
+            "sfx": "laughter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-09",
+      "folder": "story_09",
+      "number": 9,
+      "title": "গলির ক্রিকেটে বিশ্বকাপ ফাইনাল",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "alley",
+      "audioFile": "videos/story_09/voice.wav",
+      "srtFile": "videos/story_09/voice.srt",
+      "mouthFile": "videos/story_09/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 9,
+        "title": "গলির ক্রিকেটে বিশ্বকাপ ফাইনাল",
+        "topic": "A neighborhood cricket match becomes a world-cup-level drama",
+        "visualStyle": "Sunny neighborhood lane, colorful houses, improvised wickets. Use stadium-style lighting and dramatic sports commentary parody.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "sakib",
+            "nameBn": "সাকিব",
+            "nameEn": "Sakib",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 15,
+            "look": "Self-declared star batsman, hero pose, no helmet",
+            "skin": "#c68a5a",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "jersey",
+              "top": "#1f7a4d",
+              "bottom": "#33415c",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "rifat",
+            "nameBn": "রিফাত",
+            "nameEn": "Rifat",
+            "role": "support",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 15,
+            "look": "Overconfident bowler in a striped tee",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#c9a227",
+              "bottom": "#2b2b2b",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "aunty",
+            "nameBn": "পাশের বাড়ির আন্টি",
+            "nameEn": "Neighbor aunty",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 50,
+            "look": "Annoyed aunty at the window in a floral sari",
+            "skin": "#a56a43",
+            "hair": "#4a4443",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#c05a8a",
+              "bottom": "#c05a8a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "friends",
+            "nameBn": "বন্ধুরা",
+            "nameEn": "Street cricket friends",
+            "role": "extra",
+            "gender": "male",
+            "ageGroup": "teen",
+            "ageYears": 14,
+            "look": "Three kid extras from the lane team",
+            "skin": "#8d5a3b",
+            "hair": "#1a1412",
+            "hairStyle": "short",
+            "outfit": {
+              "kind": "tshirt",
+              "top": "#d97b3a",
+              "bottom": "#2d3a52",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[excited] আজ গলির মাঠে বিশ্বকাপ ফাইনাল—অন্তত ছেলেদের কাছে!",
+            "spokenText": "আজ গলির মাঠে বিশ্বকাপ ফাইনাল, অন্তত ছেলেদের কাছে!",
+            "tags": [
+              "excited"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[heroic] ব্যাট হাতে সাকিব, চোখে চ্যাম্পিয়ন হওয়ার স্বপ্ন!",
+            "spokenText": "ব্যাট হাতে সাকিব, চোখে চ্যাম্পিয়ন হওয়ার স্বপ্ন!",
+            "tags": [
+              "heroic"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[confident] অন্যদিকে রিফাত বল হাতে ভয়ংকর বোলার!",
+            "spokenText": "অন্যদিকে রিফাত বল হাতে ভয়ংকর বোলার!",
+            "tags": [
+              "confident"
+            ],
+            "emotion": "happy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[dramatic] বল ছুটে এলো, সাকিব ব্যাট ঘোরাল—কিন্তু মিস!",
+            "spokenText": "বল ছুটে এলো, সাকিব ব্যাট ঘোরাল, কিন্তু মিস!",
+            "tags": [
+              "dramatic"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[shouting] সবাই চেঁচিয়ে উঠল, আউট! কিন্তু সাকিব মানে না!",
+            "spokenText": "সবাই চেঁচিয়ে উঠল, আউট! কিন্তু সাকিব মানে না!",
+            "tags": [
+              "shouting"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "friends"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 4,
+            "wordCount": 8
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[arguing] সে বলল, বলটা বাঁকা ছিল, তাই আমি মিস করেছি!",
+            "spokenText": "সে বলল, বলটা বাঁকা ছিল, তাই আমি মিস করেছি!",
+            "tags": [
+              "arguing"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "sakib"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 9,
+            "wordCount": 9
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[suspense] পরের বল ব্যাটে লেগে সোজা পাশের বাড়িতে!",
+            "spokenText": "পরের বল ব্যাটে লেগে সোজা পাশের বাড়িতে!",
+            "tags": [
+              "suspense"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 7
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[scared] জানালা খুলে আন্টি বল হাতে হাজির!",
+            "spokenText": "জানালা খুলে আন্টি বল হাতে হাজির!",
+            "tags": [
+              "scared"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[strict] আন্টি বললেন, আর একবার বল এলে খেলা বন্ধ!",
+            "spokenText": "আন্টি বললেন, আর একবার বল এলে খেলা বন্ধ!",
+            "tags": [
+              "strict"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "aunty"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[disappointed] সাকিব ফিসফিস করল, বিশ্বকাপ গেল, বলও গেল!",
+            "spokenText": "সাকিব ফিসফিস করল, বিশ্বকাপ গেল, বলও গেল!",
+            "tags": [
+              "disappointed"
+            ],
+            "emotion": "sad",
+            "speakerIds": [
+              "sakib"
+            ],
+            "quoteStartWord": 3,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "গলির ছেলেরা ইট দিয়ে উইকেট বানায়।",
+            "camera": "Wide establishing shot.",
+            "caption": "ফাইনাল ম্যাচ!",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "সাকিব ব্যাট হাতে হেলমেট ছাড়া নায়কোচিত ভঙ্গি করে।",
+            "camera": "Low-angle hero shot.",
+            "caption": "আমি প্রস্তুত!",
+            "sfx": null
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "রিফাত বল ঘুরিয়ে বোলিংয়ের প্রস্তুতি নেয়।",
+            "camera": "Close-up on ball; slow motion.",
+            "caption": null,
+            "sfx": "whoosh"
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "বল ছোড়ে; সাকিব জোরে ব্যাট চালায় কিন্তু মিস করে।",
+            "camera": "Fast swing; ball passes.",
+            "caption": null,
+            "sfx": "whoosh"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "সবাই চিৎকার করে, “আউট!” সাকিব মানতে চায় না।",
+            "camera": "Group reaction; zoom.",
+            "caption": "নো বল!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "সাকিব বলে, “বলটা বাঁকা ছিল!”",
+            "camera": "Close-up; exaggerated complaint.",
+            "caption": "বল বাঁকা!",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "আবার বল; ব্যাটে লেগে পাশের বাড়ির দিকে যায়।",
+            "camera": "Ball-follow camera.",
+            "caption": null,
+            "sfx": "impact"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "জানালা খুলে আন্টি বল হাতে রাগী মুখে দাঁড়ান।",
+            "camera": "Dramatic window reveal.",
+            "caption": "আবার!",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "সবাই চুপ; আন্টি বলেন, “খেলা বন্ধ!”",
+            "camera": "Wide shot; players freeze.",
+            "caption": null,
+            "sfx": "record scratch"
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "সাকিব ফিসফিস করে, “বিশ্বকাপ গেল, বলও গেল!”",
+            "camera": "Freeze-frame; comic ending.",
+            "caption": "ম্যাচ শেষ!",
+            "sfx": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-10",
+      "folder": "story_10",
+      "number": 10,
+      "title": "সকালের অ্যালার্মের সঙ্গে যুদ্ধ",
+      "kind": "reel",
+      "format": {
+        "id": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60
+      },
+      "background": "bedroom-morning",
+      "audioFile": "videos/story_10/voice.wav",
+      "srtFile": "videos/story_10/voice.srt",
+      "mouthFile": "videos/story_10/mouth.json",
+      "assets": {
+        "audio": true,
+        "srt": true,
+        "mouth": false
+      },
+      "script": {
+        "number": 10,
+        "title": "সকালের অ্যালার্মের সঙ্গে যুদ্ধ",
+        "topic": "A sleepy person fights the morning alarm",
+        "visualStyle": "Soft sunrise orange, cozy bedroom, exaggerated sleepy expressions. Use alarm-clock close-ups, blanket movement, and quick cuts.",
+        "targetDurationSec": 35,
+        "characters": [
+          {
+            "id": "emon",
+            "nameBn": "ইমন",
+            "nameEn": "Emon",
+            "role": "lead",
+            "gender": "male",
+            "ageGroup": "young-adult",
+            "ageYears": 22,
+            "look": "Sleepy young man in striped pyjamas, messy hair",
+            "skin": "#b07548",
+            "hair": "#1a1412",
+            "hairStyle": "messy",
+            "outfit": {
+              "kind": "pyjama",
+              "top": "#5a7fb0",
+              "bottom": "#5a7fb0",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          },
+          {
+            "id": "mother",
+            "nameBn": "মা",
+            "nameEn": "Mother",
+            "role": "support",
+            "gender": "female",
+            "ageGroup": "middle-aged",
+            "ageYears": 50,
+            "look": "Patient but firm mother who wakes the house",
+            "skin": "#a56a43",
+            "hair": "#6d6866",
+            "hairStyle": "bun",
+            "outfit": {
+              "kind": "sari",
+              "top": "#4f7d6a",
+              "bottom": "#4f7d6a",
+              "shoes": "#3a2a20"
+            },
+            "accessory": "none"
+          }
+        ],
+        "lines": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "rawText": "[sleepy] সকাল সাতটা, কিন্তু ইমনের ঘুমের কোনো শেষ নেই!",
+            "spokenText": "সকাল সাতটা, কিন্তু ইমনের ঘুমের কোনো শেষ নেই!",
+            "tags": [
+              "sleepy"
+            ],
+            "emotion": "sleepy",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "rawText": "[annoying alarm] ফোনের অ্যালার্ম বাজছে—ট্রিং ট্রিং ট্রিং!",
+            "spokenText": "ফোনের অ্যালার্ম বাজছে, ট্রিং ট্রিং ট্রিং!",
+            "tags": [
+              "annoying alarm"
+            ],
+            "emotion": "angry",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 6
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "rawText": "[sleepy] ইমন চোখ না খুলেই বলল, আর পাঁচ মিনিট!",
+            "spokenText": "ইমন চোখ না খুলেই বলল, আর পাঁচ মিনিট!",
+            "tags": [
+              "sleepy"
+            ],
+            "emotion": "sleepy",
+            "speakerIds": [
+              "emon"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 8,
+            "wordCount": 8
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "rawText": "[irritated] অ্যালার্ম আবার বাজে, এবার বালিশ দিয়ে ফোন ঢেকে দিল!",
+            "spokenText": "অ্যালার্ম আবার বাজে, এবার বালিশ দিয়ে ফোন ঢেকে দিল!",
+            "tags": [
+              "irritated"
+            ],
+            "emotion": "angry",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "rawText": "[motherly] মা দরজা থেকে বললেন, ইমন, উঠবি না?",
+            "spokenText": "মা দরজা থেকে বললেন, ইমন, উঠবি না?",
+            "tags": [
+              "motherly"
+            ],
+            "emotion": "neutral",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 4,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "rawText": "[mumbling] ইমন কম্বলের ভেতর থেকে বলল, উঠেছি মা!",
+            "spokenText": "ইমন কম্বলের ভেতর থেকে বলল, উঠেছি মা!",
+            "tags": [
+              "mumbling"
+            ],
+            "emotion": "sleepy",
+            "speakerIds": [
+              "emon"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "rawText": "[dramatic] মা ঘরে ঢুকে এক টানে কম্বল সরিয়ে দিলেন!",
+            "spokenText": "মা ঘরে ঢুকে এক টানে কম্বল সরিয়ে দিলেন!",
+            "tags": [
+              "dramatic"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 8
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "rawText": "[confused] ইমন আধা ঘুমে জিজ্ঞেস করল, কয়টা বাজে?",
+            "spokenText": "ইমন আধা ঘুমে জিজ্ঞেস করল, কয়টা বাজে?",
+            "tags": [
+              "confused"
+            ],
+            "emotion": "shocked",
+            "speakerIds": [
+              "emon"
+            ],
+            "quoteStartWord": 5,
+            "quoteEndWord": 7,
+            "wordCount": 7
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "rawText": "[shouting] মা বললেন, সাড়ে আটটা! ইমন লাফ দিয়ে উঠল!",
+            "spokenText": "মা বললেন, সাড়ে আটটা! ইমন লাফ দিয়ে উঠল!",
+            "tags": [
+              "shouting"
+            ],
+            "emotion": "angry",
+            "speakerIds": [
+              "mother"
+            ],
+            "quoteStartWord": 2,
+            "quoteEndWord": 4,
+            "wordCount": 8
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "rawText": "[rushed] এক পায়ে মোজা, আরেক পায়ে স্যান্ডেল—এইভাবেই দৌড় শুরু!",
+            "spokenText": "এক পায়ে মোজা, আরেক পায়ে স্যান্ডেল, এইভাবেই দৌড় শুরু!",
+            "tags": [
+              "rushed"
+            ],
+            "emotion": "scared",
+            "speakerIds": [],
+            "quoteStartWord": null,
+            "quoteEndWord": null,
+            "wordCount": 9
+          }
+        ],
+        "scenes": [
+          {
+            "index": 1,
+            "startSec": 0,
+            "endSec": 3.5,
+            "visual": "ঘড়িতে সকাল; ইমন কম্বলের নিচে ঘুমাচ্ছে।",
+            "camera": "Wide bedroom shot.",
+            "caption": "সকাল ৭টা",
+            "sfx": null
+          },
+          {
+            "index": 2,
+            "startSec": 3.5,
+            "endSec": 7,
+            "visual": "ফোনের অ্যালার্ম বাজে।",
+            "camera": "Extreme close-up on phone.",
+            "caption": null,
+            "sfx": "alarm"
+          },
+          {
+            "index": 3,
+            "startSec": 7,
+            "endSec": 10.5,
+            "visual": "ইমন চোখ না খুলেই অ্যালার্ম বন্ধ করে।",
+            "camera": "Hand emerges from blanket.",
+            "caption": "আর ৫ মিনিট…",
+            "sfx": null
+          },
+          {
+            "index": 4,
+            "startSec": 10.5,
+            "endSec": 14,
+            "visual": "আবার অ্যালার্ম; ইমন বালিশ দিয়ে ফোন ঢাকে।",
+            "camera": "Quick repeat cut.",
+            "caption": null,
+            "sfx": "alarm louder"
+          },
+          {
+            "index": 5,
+            "startSec": 14,
+            "endSec": 17.5,
+            "visual": "মা দরজা থেকে বলেন, “উঠবি না?”",
+            "camera": "Doorway shot.",
+            "caption": "উঠে পড়!",
+            "sfx": null
+          },
+          {
+            "index": 6,
+            "startSec": 17.5,
+            "endSec": 21,
+            "visual": "ইমন বলে, “উঠেছি!” কিন্তু কম্বলের ভেতরেই থাকে।",
+            "camera": "Blanket wiggle; sleepy voice.",
+            "caption": "উঠেছি মা!",
+            "sfx": null
+          },
+          {
+            "index": 7,
+            "startSec": 21,
+            "endSec": 24.5,
+            "visual": "মা ঘরে ঢুকে কম্বল টানেন।",
+            "camera": "Fast pull-back reveal.",
+            "caption": null,
+            "sfx": "whoosh"
+          },
+          {
+            "index": 8,
+            "startSec": 24.5,
+            "endSec": 28,
+            "visual": "ইমন বিছানায় বসে, চোখ আধখোলা।",
+            "camera": "Wobbly sleepy animation.",
+            "caption": "কয়টা বাজে?",
+            "sfx": null
+          },
+          {
+            "index": 9,
+            "startSec": 28,
+            "endSec": 31.5,
+            "visual": "মা বলেন, “সাড়ে আটটা!” ইমন লাফিয়ে ওঠে।",
+            "camera": "Sudden zoom; alarm sting.",
+            "caption": "সাড়ে আটটা!",
+            "sfx": null
+          },
+          {
+            "index": 10,
+            "startSec": 31.5,
+            "endSec": 35,
+            "visual": "ইমন দৌড়াতে গিয়ে এক পায়ে মোজা, আরেক পায়ে স্যান্ডেল পরে বের হয়।",
+            "camera": "Fast exit; freeze-frame.",
+            "caption": null,
+            "sfx": "running feet"
+          }
+        ]
+      }
+    }
+  ]
+}

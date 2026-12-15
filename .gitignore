@@ -1,0 +1,11 @@
+node_modules/
+out/
+chunks/
+dist/
+build/
+.remotion/
+tools/
+.env
+*.log
+.DS_Store
+Thumbs.db
