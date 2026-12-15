@@ -119,7 +119,8 @@ export const HeadCover: React.FC<P> = ({ def, build }) => {
   if (!build.covered) return null;
   const w = headWidth(build);
   const cloth = def.outfit.top;
-  const outer = `M 0 -1010 C ${w + 34} -1010 ${w + 38} -940 ${w + 32} -880 C ${w + 36} -842 ${w + 70} -826 ${w + 82} -792 L ${-w - 82} -792 C ${-w - 70} -826 ${-w - 36} -842 ${-w - 32} -880 C ${-w - 38} -940 ${-w - 34} -1010 0 -1010 Z`;
+  const sw = build.shoulderW;
+  const outer = `M 0 -1010 C ${w + 34} -1010 ${w + 38} -940 ${w + 30} -884 C ${w + 34} -856 ${sw + 2} -842 ${sw + 6} -806 L ${-sw - 6} -806 C ${-sw - 2} -842 ${-w - 34} -856 ${-w - 30} -884 C ${-w - 38} -940 ${-w - 34} -1010 0 -1010 Z`;
   const ow = w - 4;
   const inner = `M ${-ow} -925 A ${ow} 62 0 0 1 ${ow} -925 A ${ow} 66 0 0 1 ${-ow} -925 Z`;
   return (

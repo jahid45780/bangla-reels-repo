@@ -54,7 +54,7 @@ export const StoryVideo: React.FC<StoryVideoProps> = ({
         seed={`${video.id}:${line.index}`}
       >
         <SceneBackground kind={video.background} />
-        <CastStage characters={script.characters} stage={stage} />
+        <CastStage characters={script.characters} stage={stage} timeline={timeline} seed={video.id} />
       </CameraRig>
 
       <Captions srtText={srtText} kind={video.kind} />
